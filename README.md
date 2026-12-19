@@ -3,7 +3,7 @@
 Portfolio interattivo di **Daniele Wolski**, Frontend Web Developer.
 Il sito si presenta come un videogioco a blocchi: dal menu principale si entra nel "server" e si esplora un mondo in cui ogni zona racconta una parte del portfolio.
 
-🌐 **Online:** [wolskidev.site](https://wolskidev.site)
+🌐 **Online:** [wolskidev.it](https://wolskidev.it)
 
 > Progetto non ufficiale. NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
@@ -17,7 +17,7 @@ Serve la connessione a internet solo per i font (Google Fonts) e per il jukebox 
 ## Pubblicazione (GitHub Pages)
 
 - Il sito è servito da **GitHub Pages** dal branch `main`, cartella principale (`/`).
-- Il file **`CNAME`** contiene il dominio personalizzato `wolskidev.site`: **non va eliminato**, altrimenti GitHub Pages perde il dominio.
+- Il file **`CNAME`** contiene il dominio personalizzato `wolskidev.it`: **non va eliminato**, altrimenti GitHub Pages perde il dominio.
 - Il file **`.nojekyll`** dice a GitHub Pages di pubblicare i file così come sono, senza elaborarli con Jekyll.
 - Un dominio personalizzato può essere collegato a un solo repository alla volta.
 
@@ -29,7 +29,7 @@ Serve la connessione a internet solo per i font (Google Fonts) e per il jukebox 
 1. **Caricamento** "WOLSKIDEV STUDIOS".
 2. **Menu principale**: logo a blocchi di pietra, frase gialla casuale (cliccabile), panorama animato.
    Pulsanti: *Giocatore singolo*, *Multigiocatore*, *Entra subito nel server*, *Opzioni*, *Esci dal gioco*.
-3. **Giocatore singolo / Multigiocatore**: liste di mondi e server (il server "Nuove Opportunità" porta direttamente ai contatti; c'è anche la "Connessione diretta" con `wolskidev.site`).
+3. **Giocatore singolo / Multigiocatore**: liste di mondi e server (il server "Nuove Opportunità" porta direttamente ai contatti; c'è anche la "Connessione diretta" con `wolskidev.it`).
 4. **Opzioni**: musica (generativa / jukebox C418 / no), suoni, difficoltà (scherzosa), salto automatico, nuvole, skin dell'ospite (Steve / classica), lingua, **Riconoscimenti**.
 5. **Mondo di gioco** con HUD: cuori, barra del caffè, barra e livello dell'esperienza, barra rapida, chat, titoli, notifiche dei progressi.
 

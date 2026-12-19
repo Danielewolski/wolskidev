@@ -132,7 +132,7 @@
     e.preventDefault();
     const v = $('#directInput').value.trim().toLowerCase();
     if (/wolski/.test(v) || v === 'localhost' || v === '127.0.0.1') { WD.audio.play('click'); join('main'); }
-    else { WD.audio.play('error'); $('#directError').textContent = `Impossibile connettersi a "${v || '?'}": server sconosciuto. Prova con wolskidev.site`; }
+    else { WD.audio.play('error'); $('#directError').textContent = `Impossibile connettersi a "${v || '?'}": server sconosciuto. Prova con wolskidev.it`; }
   });
 
   /* ---------- Ingresso nel mondo ---------- */
@@ -140,7 +140,7 @@
     show('connecting');
     const steps = kind === 'world'
       ? [['Caricamento del mondo...', ''], ['Preparazione dello spawn...', '42%'], ['Preparazione dello spawn...', '100%']]
-      : [['Connessione al server...', 'wolskidev.site'], ['Accesso in corso...', ''], ['Caricamento del terreno...', '']];
+      : [['Connessione al server...', 'wolskidev.it'], ['Accesso in corso...', ''], ['Caricamento del terreno...', '']];
     steps.forEach(([t, s], i) => setTimeout(() => { $('#connText').textContent = t; $('#connSub').textContent = s; }, i * 600));
     setTimeout(() => {
       show('game');
